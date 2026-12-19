@@ -98,3 +98,14 @@ Escala: ★☆☆ baixa · ★★☆ média · ★★★ alta
 - **Conservadorismo condicional (Basu):** verifica se as más notícias entram no lucro mais rápido do que as boas.
 - **Análise de conteúdo:** codificação sistemática de textos (notas explicativas, relatórios de auditoria) em categorias.
 - **Simulação contrafactual / ex ante:** recalcular números sob uma regra diferente ou ainda não vigente.
+
+---
+
+## Ideia 8 – Reação do mercado aos marcos da Reforma Tributária *(nova, só com dados públicos)*
+
+- **Pergunta:** O mercado precificou a Reforma Tributária nas incorporadoras? O retorno das ações foi diferente nas datas-chave (aprovação da EC 132/2023, envio do PLP 68/2024, aprovação e sanção da LC 214/2025), comparado ao de outros setores?
+- **Método:** **estudo de evento** (retorno anormal) com cotações da B3, mais análise de como as empresas passaram a divulgar o tema (notas explicativas, Formulário de Referência).
+- **Originalidade:** ★★★ · **Viabilidade:** ★★★ · **Aderência:** ★★☆ ("Governo": política tributária)
+- **Risco:** muitas notícias ao mesmo tempo (juros, fiscal). Mitigação: janelas curtas e grupo de comparação.
+
+> **Atualização 2026-12-19:** as ideias 7 e a parte "casos de Belém" da ideia 5 foram descartadas (ver `00-diario-de-decisoes.md`).
